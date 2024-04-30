@@ -3,7 +3,7 @@
 # Return codes:
 
 | Codes | Codename | What does it mean? | how to fix |
-| :--- | :---------- |:-------- |:------ |
+| :-- | :---------- |:-------- |:------ |
 | 100 | Success | Successfuly finished |
 | 101 | Success | Succesfuly finished, but with small complications | You dont have to, but you can check your code |
 | 400 | Unknown Error | Check logs and report it |
