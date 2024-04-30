@@ -1,1 +1,3 @@
-Welcome to the Cosita-Toolkit wiki!
+# Welcome to the Cosita-Toolkit wiki!
+
+# Error codes:
